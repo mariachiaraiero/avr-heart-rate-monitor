@@ -1,0 +1,28 @@
+# File temporanei e di backup
+*~
+*.bak
+*.tmp
+
+# Object file e binari compilati
+*.o
+*.obj
+*.hex
+*.elf
+*.bin
+*.a
+
+# Microchip Studio / Atmel Studio
+Debug/
+Release/
+.vs/
+*.suo
+*.user
+*.lss
+*.map
+*.eep
+*.sym
+*.cof
+*.lst
+*.rom
+*.aps
+*.aws
